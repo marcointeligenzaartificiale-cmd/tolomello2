@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Marco Tolisano | Saldatore specializzato a Bergamo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marco Tolisano, saldatore specializzato a Bergamo. Saldatura a filo su ferro e acciaio, lettura disegno meccanico, lavorazioni di precisione per aziende metalmeccaniche.">
+  <meta name="keywords" content="saldatore Bergamo, saldatore specializzato Bergamo, saldatura a filo Bergamo, assemblatore metalmeccanico Bergamo, saldatura ferro acciaio Bergamo">
+  <meta name="author" content="Marco Tolisano">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #fff4e6 0%, #ffe6d5 100%);
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* Cards e sfondi accesi */
+    .hero, section {
+      background: #ffffff;
+      border-radius: 32px;
+      border: none;
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s;
+    }
+
+    .hero:hover, section:hover {
+      box-shadow: 0 25px 40px -14px rgba(0, 0, 0, 0.15);
+    }
+
+    .hero {
+      padding: 2.2rem 2.2rem;
+      margin-bottom: 2rem;
+      background: linear-gradient(135deg, #fff 0%, #fffaf5 100%);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: #ffedd5;
+      padding: 0.4rem 1.3rem 0.4rem 1rem;
+      border-radius: 80px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #ea580c;
+      width: fit-content;
+      margin-bottom: 1.2rem;
+      border: 1px solid #fed7aa;
+    }
+
+    .badge-dot {
+      width: 12px;
+      height: 12px;
+      background: #f97316;
+      border-radius: 20px;
+      display: inline-block;
+      box-shadow: 0 0 0 2px #fff0e0;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #c2410c, #f97316);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: #475569;
+      max-width: 85%;
+      border-left: 4px solid #f97316;
+      padding-left: 1.2rem;
+      margin-bottom: 2rem;
+      font-weight: 500;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: stretch;
+      justify-content: space-between;
+    }
+
+    .usp-box {
+      flex: 2;
+      background: #fff7ed;
+      border-radius: 24px;
+      padding: 1.4rem 1.8rem;
+      border-left: 8px solid #f97316;
+      box-shadow: 0 6px 14px rgba(249, 115, 22, 0.08);
+    }
+
+    .usp-title {
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      color: #9a3412;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .usp-title::before {
+      content: "⚡";
+      font-size: 1.2rem;
+    }
+
+    .usp-text {
+      color: #2c3e4e;
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .contact-card {
+      flex: 1.2;
+      background: linear-gradient(125deg, #fff2e6, #ffffff);
+      border-radius: 28px;
+      padding: 1.4rem 1.6rem;
+      border: 2px solid #fed7aa;
+      box-shadow: 0 12px 20px -10px rgba(249, 115, 22, 0.2);
+    }
+
+    .contact-label {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #c2410c;
+      margin-top: 0.8rem;
+    }
+
+    .contact-value {
+      font-weight: 600;
+      margin-top: 0.2rem;
+      word-break: break-word;
+      font-size: 1rem;
+    }
+
+    .contact-value a {
+      text-decoration: none;
+      color: #f97316;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .contact-value a:hover {
+      color: #c2410c;
+      text-decoration: underline;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: 1.4rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.75rem 1.5rem;
+      font-weight: 700;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: all 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: #f97316;
+      color: white;
+      box-shadow: 0 8px 18px -6px #f97316;
+    }
+
+    .btn-primary:hover {
+      background: #ea580c;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 22px -8px #ea580c;
+    }
+
+    .btn-outline {
+      background: white;
+      color: #ea580c;
+      border: 2px solid #fed7aa;
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      border-color: #f97316;
+      background: #fff3e9;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 2rem 2rem;
+      margin-bottom: 2rem;
+      background: white;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #7c2d12;
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.3px;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2:after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #f97316;
+      border-radius: 4px;
+      margin-top: 6px;
+    }
+
+    .section-intro {
+      color: #334155;
+      margin-bottom: 1.8rem;
+      font-size: 1rem;
+      border-left: 4px solid #f97316;
+      padding-left: 1.2rem;
+      font-weight: 500;
+    }
+
+    .two-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .list {
+      list-style: none;
+      margin-top: 0.4rem;
+    }
+
+    .list li {
+      margin-bottom: 0.7rem;
+      padding-left: 1.5rem;
+      position: relative;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .list li::before {
+      content: "🔥";
+      position: absolute;
+      left: 0;
+      top: -1px;
+      color: #f97316;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .tagline {
+      font-weight: 800;
+      margin-bottom: 0.7rem;
+      color: #b45309;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1.6rem;
+    }
+
+    .pill {
+      background: #fff2e6;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #c2410c;
+      border: 1px solid #fed7aa;
+      transition: 0.1s;
+    }
+
+    .experience-item {
+      margin-top: 1.8rem;
+      padding-top: 1.4rem;
+      border-top: 2px dashed #fed7aa;
+    }
+
+    .experience-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.6rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .experience-role {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #9a3412;
+      background: #fff3e9;
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+    }
+
+    .experience-company {
+      font-size: 0.8rem;
+      background: #f1f5f9;
+      padding: 0.2rem 0.9rem;
+      border-radius: 40px;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    .experience-body {
+      font-size: 0.93rem;
+      margin-bottom: 0.6rem;
+      font-weight: 500;
+      color: #334155;
+    }
+
+    .cta-final {
+      text-align: center;
+      background: linear-gradient(115deg, #fff8f0, #ffffff);
+      border: 2px solid #ffddb0;
+    }
+
+    .cta-final p {
+      max-width: 700px;
+      margin: 0.8rem auto;
+      color: #374151;
+      font-weight: 500;
+    }
+
+    .cta-final .btn-primary {
+      background: #f97316;
+      font-size: 1rem;
+      padding: 0.85rem 2rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: #b45309;
+      border-top: 2px solid #fed7aa;
+      padding-top: 1.8rem;
+      font-weight: 500;
+    }
+
+    @media (max-width: 780px) {
+      .page {
+        padding: 1rem;
+      }
+      h1 {
+        font-size: 1.9rem;
+      }
+      .hero-grid {
+        flex-direction: column;
+      }
+      .two-cols {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+      .hero-subtitle {
+        max-width: 100%;
+      }
+      section {
+        padding: 1.3rem;
+      }
+      .usp-box, .contact-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <!-- Hero section con colori accesi -->
+  <div class="hero">
+    <div class="badge">
+      <span class="badge-dot"></span>
+      <span>SALDATORE SPECIALIZZATO | BERGAMO E PROVINCIA</span>
+    </div>
+    <h1>Saldatura di precisione su ferro e acciaio per aziende metalmeccaniche esigenti</h1>
+    <p class="hero-subtitle">
+      <strong>Marco Tolisano</strong> – saldatore e assemblatore metalmeccanico. 
+      Saldatura a filo su ferro e acciaio da <strong>1 mm a 5 cm di spessore</strong>, lettura disegno meccanico,
+      controllo con micrometro. Pezzi che si montano al primo colpo, senza rilavorazioni.
+    </p>
+
+    <div class="hero-grid">
+      <div class="usp-box">
+        <div class="usp-title">IL TUO RIFERIMENTO PER SALDATURE COMPLESSE</div>
+        <p class="usp-text">
+          Non cerchi solo un saldatore, ma un tecnico che sappia <strong>risolvere problemi</strong>:
+          spessori diversi, tolleranze strette, pezzi unici o piccole serie. Grazie all'esperienza su
+          <strong>macchinari medicali</strong> e <strong>pezzi da cantiere su misura</strong>, unisco
+          precisione da officina e robustezza da cantiere. Consegno strutture solide, pulite e pronte all'uso.
+        </p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-label">📍 ZONA OPERATIVA</div>
+        <div class="contact-value">Cologno al Serio (BG) – tutta la provincia di Bergamo e limitrofe</div>
+        <div class="contact-label">📞 TELEFONO</div>
+        <div class="contact-value"><a href="tel:+393337110967">+39 333 711 0967</a></div>
+        <div class="contact-label">✉️ EMAIL</div>
+        <div class="contact-value"><a href="mailto:marcotolomello@gmail.com">marcotolomello@gmail.com</a></div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+393337110967">📞 Chiama ora</a>
+          <a class="btn btn-outline" href="mailto:marcotolomello@gmail.com?subject=Richiesta%20saldatura%20-%20azienda%20metalmeccanica">✉️ Invia email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Problema soluzione -->
+    <section id="problema-soluzione">
+      <h2>Il problema delle aziende metalmeccaniche</h2>
+      <p class="section-intro">
+        Tempi stretti, tolleranze strette. Una saldatura fuori quota blocca l’intera commessa. 
+        Serve un professionista che legga il disegno meccanico e garantisca assemblaggi perfetti.
+      </p>
+      <div class="two-cols">
+        <div>
+          <p class="tagline">🔧 Cosa ti metto a disposizione</p>
+          <ul class="list">
+            <li><strong>Saldatura a filo su ferro e acciaio</strong> – spessori 1 mm → 5 cm</li>
+            <li><strong>Lettura del disegno meccanico</strong> (quote, tolleranze, simboli)</li>
+            <li><strong>Controlli qualità con micrometro</strong> e strumenti di precisione</li>
+            <li><strong>Assemblaggio metalmeccanico</strong> di strutture, telai, carpenteria</li>
+            <li><strong>Affidabilità e puntualità</strong> – comunicazione chiara con ufficio tecnico</li>
+          </ul>
+        </div>
+        <div>
+          <p class="tagline">⚡ Vantaggi per la tua azienda</p>
+          <ul class="list">
+            <li>Meno rilavorazioni e scarti – saldature conformi al disegno</li>
+            <li>Montaggi rapidi in cantiere o in linea, pezzi coerenti tra loro</li>
+            <li>Un unico interlocutore che capisce officine, cantieri e produzione in serie</li>
+            <li>Supporto concreto su picchi produttivi o commesse speciali</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Saldatore specializzato Bergamo</span>
+        <span class="pill">Saldatura a filo ferro acciaio</span>
+        <span class="pill">Assemblatore metalmeccanico</span>
+        <span class="pill">Lettura disegno meccanico</span>
+        <span class="pill">Controlli dimensionali</span>
+      </div>
+    </section>
+
+    <!-- Esperienza -->
+    <section id="esperienza">
+      <h2>Esperienza su macchinari medicali e cantieri su misura</h2>
+      <p class="section-intro">
+        Ogni esperienza ha rafforzato la mia precisione, il rispetto delle procedure e la capacità di adattarmi 
+        a contesti produttivi esigenti.
+      </p>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <span class="experience-role">Saldatore e assemblatore medicale</span>
+          <span class="experience-company">Matachana Italy</span>
+        </div>
+        <p class="experience-body">
+          Produzione di dispositivi medicali – qualità non negoziabile. Abituato a seguire procedure stringenti.
+        </p>
+        <ul class="list">
+          <li>Saldature pulite e ripetibili, attenzione all’estetica e funzionalità</li>
+          <li>Collaborazione con controllo qualità per la conformità finale</li>
+          <li>Documentazione e tracciabilità dei processi</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <span class="experience-role">Saldatore per pezzi da cantiere su misura</span>
+          <span class="experience-company">Malavolta</span>
+        </div>
+        <p class="experience-body">
+          Pezzi unici, geometrie complesse e tempi stretti. Sviluppata flessibilità e problem-solving.
+        </p>
+        <ul class="list">
+          <li>Gestione spessori variabili e situazioni non standard</li>
+          <li>Orientamento al risultato: il pezzo deve funzionare in cantiere</li>
+          <li>Adattabilità a modifiche e richieste in corso d’opera</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <span class="experience-role">Operaio polifunzionale metalmeccanico</span>
+          <span class="experience-company">Diverse realtà produttive</span>
+        </div>
+        <p class="experience-body">
+          Mansioni trasversali: saldatura, assemblaggio, movimentazione, supporto produzione.
+        </p>
+        <ul class="list">
+          <li>Interfaccia con magazzino, ufficio tecnico e responsabili di reparto</li>
+          <li>Inserimento rapido in nuovi contesti, rispetto di regole e ritmi</li>
+          <li>Prevenzione di problemi di montaggio grazie all’esperienza polivalente</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Competenze tecniche -->
+    <section id="competenze">
+      <h2>Competenze tecniche in breve</h2>
+      <div class="two-cols">
+        <div>
+          <p class="tagline">🔥 Saldatura e lavorazione metalli</p>
+          <ul class="list">
+            <li>Saldatura MIG/MAG a filo continuo su <strong>ferro e acciaio</strong></li>
+            <li>Gestione spessori da <strong>1 mm a 5 cm</strong>, parametri ottimizzati</li>
+            <li>Preparazione bordi e lavorazioni meccaniche pre-saldatura</li>
+            <li>Assemblaggio strutture metalliche, telai, componenti meccanici</li>
+          </ul>
+        </div>
+        <div>
+          <p class="tagline">📐 Precisione e controllo qualità</p>
+          <ul class="list">
+            <li><strong>Lettura disegno meccanico</strong> (GD&T, simboli saldatura)</li>
+            <li>Controllo dimensionale con <strong>micrometro, calibro, comparatore</strong></li>
+            <li>Verifica accoppiamenti e tolleranze geometriche</li>
+            <li>Rispetto delle norme di sicurezza e procedure aziendali</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pill-row">
+        <span class="pill">MIG/MAG acciaio</span>
+        <span class="pill">Micrometro e calibri</span>
+        <span class="pill">Lettura GD&T</span>
+        <span class="pill">Carpenteria leggera</span>
+        <span class="pill">Saldatura in opera</span>
+      </div>
+    </section>
+
+    <!-- Call to action finale -->
+    <section id="contatti" class="cta-final">
+      <h2>Parliamo della tua prossima commessa</h2>
+      <p>
+        Cerchi un <strong>saldatore specializzato nella zona di Bergamo</strong> che unisca precisione, 
+        lettura del disegno meccanico e affidabilità? Contattami senza impegno.
+      </p>
+      <div class="cta-row" style="justify-content: center;">
+        <a class="btn btn-primary" href="tel:+393337110967">📞 Chiama ora</a>
+        <a class="btn btn-outline" href="mailto:marcotolomello@gmail.com?subject=Richiesta%20collaborazione%20saldatura%20-%20Bergamo">✉️ Richiedi disponibilità</a>
+      </div>
+      <p style="font-size: 0.9rem; margin-top: 1rem;">
+        ✅ Disponibile per officine, carpenterie, aziende metalmeccaniche e cantieri<br>
+        in tutta la provincia di Bergamo e zone limitrofe.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="currentYear"></span> – Marco Tolisano, saldatore e assemblatore metalmeccanico – Cologno al Serio (BG)
+  </footer>
+</div>
+
+<script>
+  document.getElementById('currentYear').innerText = new Date().getFullYear();
+</script>
+</body>
+</html>
